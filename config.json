@@ -1,0 +1,28 @@
+{
+    "schedule": {
+      "weekday": 1,
+      "nth": 2
+    },
+    "smtp": {
+      "host": "smtp.example.com",
+      "port": 587,
+      "username": "user@example.com",
+      "password": "yourpassword"
+    },
+    "email": {
+      "from": "user@example.com",
+      "recipients": [
+        "user1@example.com",
+        "user2@example.com"
+      ],
+      "subject": "Напоминание о заполнении табеля"
+    },
+    "retry": {
+      "attempts": 3,
+      "delay_seconds": 60
+    },
+    "logging": {
+      "file": "./mail_scheduler.log",
+      "level": "INFO"
+    }
+  }
